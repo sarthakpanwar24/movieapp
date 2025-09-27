@@ -12,7 +12,6 @@ dist
 dist-ssr
 *.local
 .env.local
-key.js 
 
 # Editor directories and files
 .vscode/*

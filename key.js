@@ -1,0 +1,1 @@
+export const VITE_WATCHMODE_API_KEY = "yt8OJgIwqdKNvIEizEC6ld3oKyJxgQ3lgpBNOkW2";
